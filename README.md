@@ -33,6 +33,28 @@ The hybrid topology program performs the following:
 
 ---
 
+## Output Graphs 
+
+### Hybrid Topology Visualization 
+![Topology](graph_outputs/window_index_1.png) 
+
+--- 
+
+### Nodes and Edges Numbered 
+![Numbered Graph](graph_outputs/window_index_2.png) 
+
+--- 
+
+### Highlighted Nodes 
+![Highlighted Nodes](graph_outputs/window_index_3.png) 
+
+--- 
+
+### Highlighted Edges 
+![Highlighted Edges](graph_outputs/window_index_4.png) 
+
+---
+
 ## Requirements
 
 - Scilab 6.x (tested with v6.0.0)
